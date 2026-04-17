@@ -65,8 +65,8 @@ export function Header() {
               </svg>
             </Icon>
           </IconButton>
-          <IconButton label="Network">
-            <Icon title="Network">
+          <IconButton label="companies" link="/companies">
+            <Icon title="companies">
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
